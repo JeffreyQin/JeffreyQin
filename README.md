@@ -6,10 +6,10 @@ I'm studying computer science at the University of Waterloo with specialization 
 
 ### 🛠️ What's in my Pocket
 
-- **Languages I speak**: Python, C/C++, Java, JavaScript/TypeScript, SQL, R
+- **Languages I speak**: Python, C++, Java, JavaScript/TypeScript, SQL, R, Shell Scripting
 - **ML & Data**: PyTorch, TensorFlow, Scikit-learn, NumPy, Pandas
-- **Web Dev**: React.js, Express.js, Streamlit, Flask, FastAPI, Spring Boot, PostgreSQL, MongoDB
-- **My Toolbox**: Linux, Git, Docker, Kubernetes, Jupyter, AWS (S3, SageMaker, EC2)
+- **Full-stack Dev**: React.js, Express.js, Streamlit, Flask, FastAPI, PostgreSQL, MongoDB, Firebase
+- **My Toolbox**: Linux, Git, Docker, Kubernetes, Jupyter Notebook, AWS (S3, SageMaker, EC2)
   
 
 ### 🎨 A bit more stuff
